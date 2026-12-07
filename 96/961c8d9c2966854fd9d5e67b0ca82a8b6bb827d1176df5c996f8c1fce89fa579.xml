@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<SpecialAbilitiesAndBuffs>
+	<HealthUp>
+		<Set name="healthIncrease">50</Set>
+		<Set name="soulsPrice">30</Set>
+		<Set name="maxLevel">20</Set>
+		<Set name="name">"Health Up"</Set>
+		<Set name="icon">"ITEM_ID_SUPERPOWER_REGENERATION"</Set>
+		<Set name="description">"Increase your health by 50 points."</Set>
+	</HealthUp>	
+	<DamageUp>
+		<Set name="damageIncrease">5</Set>
+		<Set name="soulsPrice">60</Set>
+		<Set name="maxLevel">15</Set>
+		<Set name="name">"Damage Up"</Set>
+		<Set name="icon">"ITEM_ID_SUPERPOWER_SHOCKING_FIST"</Set>
+		<Set name="description">"Increase your damage by 5 points."</Set>
+	</DamageUp>	
+	<LifeStealPunch>
+		<Set name="lifeStealPercentage">2</Set>
+		<Set name="soulsPrice">120</Set>
+		<Set name="maxLevel">5</Set>
+		<Set name="particleType">"LifeSteal"</Set>
+		<Set name="name">"Life Steal"</Set>
+		<Set name="icon">"ITEM_ID_COSMIC_POWER_LIFE_HARVEST"</Set>
+		<Set name="description">"Recover 2% health of damage dealt."</Set>
+	</LifeStealPunch>
+</SpecialAbilitiesAndBuffs>

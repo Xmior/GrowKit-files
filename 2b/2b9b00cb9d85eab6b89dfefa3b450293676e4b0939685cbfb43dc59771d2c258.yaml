@@ -1,0 +1,52 @@
+Rewards:
+- Name: Bronze_1
+  ConditionalItems:
+  - Condition:
+      Type: Percent
+      Min: 0
+      Max: 25
+    Items:
+    - ItemID: ITEM_ID_GEMS
+      Count: 10000
+  - Condition:
+      Type: Percent
+      Min: 25
+      Max: 50
+    Items:
+    - ItemID: ITEM_ID_GEMS
+      Count: 1000
+    - ItemID: ITEM_ID_DUNGEONS_SCROLLS
+      Count: 10
+  - Condition:
+      Type: Percent
+      Min: 50
+      Max: 100
+    Items:
+    - ItemID: ITEM_ID_GEMS
+      Count: 100
+  - Condition:
+      Type: Rank
+      Min: 1
+      Max: 1
+    Items:
+    - ItemID: ITEM_ID_BIG_LOCK
+      Count: 50
+    Achievements:
+    - EventID: WIN_DUNGEON_BRONZE_RANK
+      Points: 1
+  - Condition:
+      Type: Rank
+      Min: 2
+      Max: 5
+    Items:
+    - ItemID: ITEM_ID_WORLD_LOCK
+      Count: 25
+  - Condition:
+      Type: Rank
+      Min: 1
+      Max: 10
+    Items:
+    - ItemID: ITEM_ID_CRYSTAL_BLOCK
+      Count: 10
+    - ItemID: ITEM_ID_DUNGEONS_BADGE_SILVER
+      Count: 1

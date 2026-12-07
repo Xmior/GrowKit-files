@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ItemRenderer name="BladeSlash">
+	<Data>
+		<Sprite name="sprite" fileName="game/particles11.rttex" textureSize="32" frame="10,24"/>
+		<ParticleSystems>
+			<ParticleSystem name="projectile_particle" updateStage="OnCreate">
+				<Emitter>
+					<Set name="particlesPerEmission">1</Set>
+					<Set name="offset">2, 0</Set>
+				</Emitter>
+				<Particle>
+					<Set name="sprite">sprite</Set>
+					<Set name="offset">0, 0</Set>
+					<Set name="blendingMode">PREMULTIPLIED_ALPHA</Set>
+					<Set name="rotateWithVelocity">true</Set>
+					<Set name="initialVelocity">20,0</Set>
+					<Set name="initialScale">2,2</Set>
+					<Set name="collisionDamageAmount">20</Set>
+					<Set name="destroyOnCollision">true</Set>
+					<Set name="collisionSize">64,64</Set>
+					<Set name="useTargetDir">true</Set>
+					<Random name="lifeTime" min="0.6" max="0.8"/>
+				</Particle>
+			</ParticleSystem>
+			<ParticleSystem name="hitSprite" updateStage="OnHit">
+				<Emitter>
+					<Set name="offset">0,0</Set>
+					<Set name="lifeTime">0</Set>
+					<Set name="particlesPerEmission">20</Set>
+					<Set name="delayTimer">0.0</Set>
+				</Emitter>
+				<Particle>
+					<Set name="sprite">sprite</Set>
+					<Set name="rotateWithVelocity">true</Set>
+					<Set name="initialScale">2,2</Set>
+					<Set name="initialVelocity">10,0</Set>
+					<Set name="useTargetDir">true</Set>
+					<Set name="blendingMode">PREMULTIPLIED_ALPHA</Set>
+					<Set name="lifeTime">0.6</Set>
+				</Particle>
+			</ParticleSystem>
+		</ParticleSystems>
+	</Data>
+</ItemRenderer>
